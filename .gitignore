@@ -1,0 +1,9 @@
+musicgen_env/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.wav
+.env
+.env.*
+.streamlit/secrets.toml
